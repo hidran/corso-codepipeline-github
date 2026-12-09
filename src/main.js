@@ -1,6 +1,6 @@
 import './style.css'
 
-const versione = 'Versione 1'
+const versione = 'Versione 2'
 
 const avvisi = [
   'Lezione su CodePipeline e GitHub',
